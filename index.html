@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Snake Challenge Game</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+    }
+    pre {
+      font-size: 24px;
+      line-height: 1.2;
+      display: inline-block;
+      background: #000;
+      color: #0f0;
+      padding: 10px;
+      border-radius: 8px;
+    }
+    button {
+      margin: 5px;
+      padding: 8px 16px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <h1>Snake Game Play and Enjoy!</h1>
+
+  <pre id="game"></pre>
+
+  <p>Choose The Level:</p>
+  <button class="difficulty" data-speed="600">Easy</button>
+  <button class="difficulty" data-speed="400">Medium</button>
+  <button class="difficulty" data-speed="200">Hard</button>
+  <br />
+  <button id="startBtn">Start</button>
+
+  <!-- External JS file -->
+  <script src="snake-game.js"></script>
+</body>
+</html>
